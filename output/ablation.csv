@@ -1,0 +1,12 @@
+kind,removed,gain_vs_recal,gain_lost_pts
+batter,(none),0.0407,0.0
+batter,xwOBA,0.0392,0.15
+batter,"plate discipline (K%, BB%, whiff%, chase%)",0.04,0.07
+batter,"contact quality (barrel%, hard-hit%, EV, LA, sweet spot)",0.0332,0.75
+batter,sprint speed,0.0385,0.22
+pitcher,(none),0.0574,0.0
+pitcher,xwOBA allowed,0.0576,-0.02
+pitcher,"strikeouts and walks (K%, BB%, whiff%, chase%)",0.0402,1.72
+pitcher,"contact allowed (barrel%, hard-hit%, GB%)",0.0533,0.41
+pitcher,fastball velocity,0.0547,0.27
+pitcher,role (share of starts),0.0538,0.36

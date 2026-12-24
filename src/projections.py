@@ -51,6 +51,8 @@ def load(spec: Spec, raw: Path = RAW) -> pd.DataFrame:
         if f.exists():
             frames.append(pd.read_csv(f))
     df = pd.concat(frames, ignore_index=True)
+    # Savant repeats identical rows for the one switch-pitcher (Pat Venditte, 2015-2020); keep one.
+    df = df.drop_duplicates(["player_id", "year"])
     df = df.rename(columns={"last_name, first_name": "name", "pa": "n", "player_age": "age"})
     for c in df.columns:
         if c not in ("name", "p_formatted_ip"):
@@ -63,7 +65,7 @@ def load(spec: Spec, raw: Path = RAW) -> pd.DataFrame:
     league_pool = df
     if spec.kind == "batter":
         p = pd.concat([pd.read_csv(raw / f"pitcher_{y}.csv")[["player_id", "year", "pa"]]
-                       for y in YEARS if (raw / f"pitcher_{y}.csv").exists()])
+                       for y in YEARS if (raw / f"pitcher_{y}.csv").exists()]).drop_duplicates(["player_id", "year"])
         m = df.merge(p.rename(columns={"pa": "bf"}), on=["player_id", "year"], how="left")
         league_pool = df[~((m.bf.fillna(0) > 3 * m.n).values)]
     for c in spec.feats:

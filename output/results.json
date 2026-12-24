@@ -1,0 +1,220 @@
+{
+ "hitters": {
+  "n_rows": 1753,
+  "n_players": 590,
+  "rmse_woba_points": {
+   "marcel": 31.06,
+   "recal": 30.55,
+   "model": 29.31
+  },
+  "alphas": [
+   300.0,
+   1000.0
+  ],
+  "vs_marcel": {
+   "gain": 0.0565,
+   "ci95": [
+    0.0437,
+    0.0685
+   ],
+   "label": "CONFIRMED"
+  },
+  "vs_recal": {
+   "gain": 0.0407,
+   "ci95": [
+    0.0261,
+    0.0545
+   ],
+   "label": "CONFIRMED"
+  },
+  "recal_vs_marcel": 0.0165,
+  "H3_vs_marcel": {
+   "gain_short": 0.0801,
+   "gain_long": 0.0372,
+   "diff": 0.0429,
+   "ci95": [
+    0.0168,
+    0.0708
+   ],
+   "label": "CONFIRMED",
+   "median_weighted_n": 4310.0
+  },
+  "H3_vs_recal": {
+   "gain_short": 0.0514,
+   "gain_long": 0.0323,
+   "diff": 0.0191,
+   "ci95": [
+    -0.0084,
+    0.0476
+   ],
+   "label": "NOT CONFIRMED",
+   "median_weighted_n": 4310.0
+  },
+  "H4_vs_marcel": {
+   "n": 176,
+   "model_closer": 124,
+   "share": 0.705,
+   "p_one_sided": 2.8756017419666945e-08,
+   "label": "CONFIRMED",
+   "threshold_woba_points": 16.0
+  },
+  "H4_vs_recal": {
+   "n": 176,
+   "model_closer": 111,
+   "share": 0.631,
+   "p_one_sided": 0.0003256679544021914,
+   "label": "CONFIRMED",
+   "threshold_woba_points": 14.0
+  },
+  "by_season": {
+   "2021": {
+    "marcel": 33.11,
+    "recal": 33.0,
+    "model": 32.65,
+    "n": 247
+   },
+   "2022": {
+    "marcel": 29.83,
+    "recal": 29.62,
+    "model": 28.45,
+    "n": 296
+   },
+   "2023": {
+    "marcel": 29.6,
+    "recal": 29.0,
+    "model": 27.03,
+    "n": 297
+   },
+   "2024": {
+    "marcel": 32.71,
+    "recal": 32.21,
+    "model": 30.22,
+    "n": 313
+   },
+   "2025": {
+    "marcel": 30.06,
+    "recal": 29.57,
+    "model": 28.36,
+    "n": 302
+   },
+   "2026": {
+    "marcel": 31.2,
+    "recal": 30.08,
+    "model": 29.39,
+    "n": 298
+   }
+  }
+ },
+ "pitchers": {
+  "n_rows": 1570,
+  "n_players": 653,
+  "rmse_woba_points": {
+   "marcel": 32.84,
+   "recal": 32.33,
+   "model": 30.47
+  },
+  "alphas": [
+   30.0,
+   100.0
+  ],
+  "vs_marcel": {
+   "gain": 0.0721,
+   "ci95": [
+    0.0537,
+    0.0905
+   ],
+   "label": "CONFIRMED"
+  },
+  "vs_recal": {
+   "gain": 0.0574,
+   "ci95": [
+    0.0404,
+    0.0751
+   ],
+   "label": "CONFIRMED"
+  },
+  "recal_vs_marcel": 0.0155,
+  "H3_vs_marcel": {
+   "gain_short": 0.0781,
+   "gain_long": 0.0667,
+   "diff": 0.0113,
+   "ci95": [
+    -0.0256,
+    0.0515
+   ],
+   "label": "NOT CONFIRMED",
+   "median_weighted_n": 1507.5
+  },
+  "H3_vs_recal": {
+   "gain_short": 0.0629,
+   "gain_long": 0.0525,
+   "diff": 0.0104,
+   "ci95": [
+    -0.0241,
+    0.047
+   ],
+   "label": "NOT CONFIRMED",
+   "median_weighted_n": 1507.5
+  },
+  "H4_vs_marcel": {
+   "n": 157,
+   "model_closer": 104,
+   "share": 0.662,
+   "p_one_sided": 2.8698637348348e-05,
+   "label": "CONFIRMED",
+   "threshold_woba_points": 22.1
+  },
+  "H4_vs_recal": {
+   "n": 157,
+   "model_closer": 99,
+   "share": 0.631,
+   "p_one_sided": 0.0006676245934995313,
+   "label": "CONFIRMED",
+   "threshold_woba_points": 20.1
+  },
+  "by_season": {
+   "2021": {
+    "marcel": 32.99,
+    "recal": 33.12,
+    "model": 30.76,
+    "n": 180
+   },
+   "2022": {
+    "marcel": 33.3,
+    "recal": 33.07,
+    "model": 31.94,
+    "n": 272
+   },
+   "2023": {
+    "marcel": 33.06,
+    "recal": 32.16,
+    "model": 30.35,
+    "n": 291
+   },
+   "2024": {
+    "marcel": 32.24,
+    "recal": 31.59,
+    "model": 30.12,
+    "n": 278
+   },
+   "2025": {
+    "marcel": 32.19,
+    "recal": 31.47,
+    "model": 29.05,
+    "n": 278
+   },
+   "2026": {
+    "marcel": 33.25,
+    "recal": 32.73,
+    "model": 30.61,
+    "n": 271
+   }
+  },
+  "secondary_era_corr": {
+   "marcel": 0.32,
+   "recal": 0.346,
+   "model": 0.456,
+   "n": 1244
+  }
+ }
+}
