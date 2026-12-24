@@ -55,3 +55,16 @@ Results that fail a rule are reported as `NOT CONFIRMED`, with the estimate.
 
 ## Known-answer checks before real data
 Synthetic players with a true talent: when xwOBA carries real signal the model must beat Marcel; when xwOBA is pure noise it must not.
+
+## Addendum (before any real-data fit, after the synthetic checks)
+The synthetic checks showed that a ridge model can beat raw Marcel **without any Statcast signal**, only by
+re-tuning how much Marcel regresses and how it ages players. Crediting that to Statcast would be wrong.
+So every hypothesis is also scored against a **recalibrated Marcel**: the same ridge model, same training
+seasons and penalty search, fed only the Marcel wOBA blend, the Marcel projection, age, age² and playing time.
+
+| | Hypothesis | `CONFIRMED` if |
+|:--|:--|:--|
+| H1b | Statcast model beats recalibrated Marcel (hitters) | same rule as H1 |
+| H2b | Same for pitchers | same rule as H2 |
+
+H1/H2 (vs. raw Marcel) stay as written. The headline claim about **Statcast** rests on H1b/H2b.
