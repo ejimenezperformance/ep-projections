@@ -86,7 +86,7 @@ python -m pytest tests -q
 - **League level for 2027** is set equal to 2026.
 - **The 80% intervals** come from the test-season errors of players with similar history length. They do not account for how much a player will play in 2027.
 - **This is a Marcel-style implementation on wOBA,** not Tango's official Marcel, which projects each component (HR, BB, ...) separately.
-- **Public projection systems** (Steamer, ZiPS, THE BAT) were not compared; their historical projections are not openly available.
+- **Professional projection systems** (Steamer, ZiPS, THE BAT) were not compared. FanGraphs keeps their historical preseason projections (Steamer since 2012, ZiPS since 2010), but for paying members only, and they cannot be redistributed here. Steamer and ZiPS are expected to be at least as accurate as this model; the test in this repo is built so they can be added as two more columns.
 
 ## References
 - Tango, T. (2004). *Marcel the Monkey Forecasting System.* tangotiger.net.
@@ -121,7 +121,7 @@ python -m pytest tests -q
 - Solo se proyecta el rendimiento por turno, no el tiempo de juego.
 - El xwOBA de temporadas pasadas se calcula con el modelo actual de Savant.
 - Para 2027 se asume el mismo nivel de liga que en 2026.
-- No se comparó contra Steamer, ZiPS ni THE BAT, porque sus proyecciones históricas no son públicas.
+- No se comparó contra Steamer, ZiPS ni THE BAT. FanGraphs guarda sus proyecciones históricas de pretemporada, pero solo para miembros de pago, y no se pueden redistribuir aquí. Se espera que Steamer y ZiPS sean por lo menos tan precisos como este modelo; la prueba del repo está armada para agregarlos como dos columnas más.
 
 ---
 *Emerson Jimenez · Emerson Performance · https://ejimenezperformance.github.io*
